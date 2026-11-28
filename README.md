@@ -1,6 +1,6 @@
 # Salmus — projeto final de linguagens formais e autômatos
 
-Reconhecedor de padrões em **C++17**, integrado de ponta a ponta:
+Reconhecedor de padrões da nossa linguagem musical da disciplina de linguagens formais e autômatos em **C++17**, integrado de ponta a ponta:
 
 **texto do padrão → árvore do núcleo → AFN de Thompson → AFD completo → AFD mínimo → aceitação da cadeia.**
 
@@ -106,8 +106,6 @@ A cadeia é recusada com aviso sobre `d`, na posição 3. O programa termina de 
 | Especificação atualizada do módulo 2 | [docs/especificacao.md](docs/especificacao.md) |
 | Decisões, alternativas descartadas e origem do código | [docs/decisoes.md](docs/decisoes.md) |
 | Previsão e resultado do crescimento | [docs/crescimento.md](docs/crescimento.md) |
-| Casos de revisão e pendência do teste humano | [docs/revisao_independente.md](docs/revisao_independente.md) |
-
 ## O que o sistema confere sozinho
 
 A bateria manual do módulo 4 continua em `tests/casos_afn.txt`, sem alterações no arquivo recebido. Cada linha contém padrão, cadeia e resultado esperado, separados por TAB; a cadeia vazia é representada por dois TABs consecutivos. Os 250 casos são executados nas três máquinas. Para essa bateria histórica, o alfabeto de compatibilidade é o conjunto de bytes 1..255, explicitado pelo teste; nenhum resultado esperado é produzido pelo próprio reconhecedor.
