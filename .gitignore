@@ -1,0 +1,9 @@
+/build*/
+/salmus
+/salmus.exe
+/salmus_testes
+/salmus_testes.exe
+*.o
+*.obj
+*.pdb
+*.ilk
