@@ -144,26 +144,6 @@ TOTAL: 1889 verificações; 0 falhas
 A compilação também foi conferida com `-Werror`, sem avisos. Dez casos adicionais foram propostos e executados por um agente de IA distinto do integrador; os 10 resultados coincidiram com as expectativas previamente registradas. Isso é uma revisão automatizada e **não comprova o requisito de teste por outra pessoa**.
 
 A implementação usa somente C++17 padrão. Windows, macOS e a configuração CMake não foram executados neste ambiente, que não disponibilizava esses sistemas/ferramentas. Não se atribui a eles uma validação que não foi realizada.
-
-## Entrega ao professor
-
-O formato exigido é o link do commit enviado ao GitHub:
-
-```text
-https://github.com/<usuario>/<repositorio>/commit/<hash>
-```
-
-Depois de concluir o registro de teste humano e colocar estes arquivos no repositório correto, na raiz desse repositório:
-
-```text
-git add README.md CMakeLists.txt .gitignore include src tests docs
-git commit -m "Integra reconhecedor de padroes dos modulos 1 a 5"
-git push
-git rev-parse HEAD
-```
-
-A identidade de autor e o remoto do grupo precisam estar configurados. Se o repositório ainda não tiver sido associado ao GitHub, configure o endereço correto e a branch antes do push. O último comando mostra o hash que deve compor o link. Abra esse endereço para verificar que o commit existe remotamente; se o repositório for privado, confirme que o professor é colaborador. Um hash ou arquivo local não comprova o envio.
-
 ## O que ainda não funciona ou não está concluído
 
 - A linguagem é regular e orientada a bytes: não implementa retroreferências, lookaround, capturas, âncoras, classes Unicode por ponto de código ou o byte NUL como símbolo. O reconhecimento é da cadeia inteira. A sintaxe aceita está integralmente definida na especificação; extensões de outros motores não são prometidas.
